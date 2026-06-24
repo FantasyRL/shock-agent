@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/memory" },
+    { "path": "packages/session" },
+    { "path": "packages/provider" },
+    { "path": "packages/agent-core" },
+    { "path": "packages/builtin-tools" }
+  ]
+}

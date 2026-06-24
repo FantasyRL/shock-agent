@@ -1,0 +1,21 @@
+{
+  "name": "@shock-agent/session",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "find dist -name '*.test.js' -print0 | xargs -0 node --test",
+    "typecheck": "tsc -b --pretty false"
+  },
+  "dependencies": {
+    "@shock-agent/memory": "workspace:*"
+  }
+}

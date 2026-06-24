@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "@shock-agent/agent-core": ["packages/agent-core/src/index.ts"],
+      "@shock-agent/builtin-tools": ["packages/builtin-tools/src/index.ts"],
+      "@shock-agent/memory": ["packages/memory/src/index.ts"],
+      "@shock-agent/provider": ["packages/provider/src/index.ts"],
+      "@shock-agent/session": ["packages/session/src/index.ts"]
+    }
+  }
+}
